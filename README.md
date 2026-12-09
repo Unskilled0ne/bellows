@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `bellows` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # bellows
 
 **XML internal-entity expansion forbidden (defusedxml) — the "billion laughs" DoS proven blocked both ways in CI.**
